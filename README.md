@@ -1,0 +1,40 @@
+# Video-to-SOP Samples & Markdown + PDF Runbook Templates
+
+Clean, anonymized screen-recording samples (`.mp4`), printable A4 SOP PDFs, and portable Markdown + relative PNG archives (`.zip`) for IT/MSP teams, operations leads, and customer onboarding handoffs.
+
+## What's Included
+
+| Path | Description |
+| :--- | :--- |
+| `samples/stock-transfer.mp4` | Sample short screen recording demonstrating a 3-step warehouse stock transfer approval workflow. |
+| `samples/stock-transfer-sop.pdf` | Matching printable A4 PDF SOP with source timestamps, step instructions, and full-width screenshots. |
+| `samples/stock-transfer-sop.zip` | Portable ZIP archive containing `guide.md` + `images/step-01.png`..`step-03.png` with relative paths for knowledge-base import testing. |
+| `samples/stock-transfer-markdown/guide.md` | Unzipped live-rendered preview on GitHub demonstrating how `guide.md` resolves relative `images/step-*.png` assets without expiring cloud video links. |
+| `samples/filter-transfers.mp4` | Silent screen recording sample with repeated clicks for scene-change frame extraction. |
+| `samples/filter-transfers-sop.pdf` & `.zip` | Matching PDF SOP and Markdown+PNG ZIP output generated from the silent recording. |
+
+## Test Knowledge-Base Image Portability Before Paying
+
+If you maintain runbooks in **IT Glue**, **Hudu**, **Halo KB / HaloPSA**, **Confluence**, **Notion**, or **GitHub**, download `samples/stock-transfer-sop.zip` (or browse [`samples/stock-transfer-markdown/guide.md`](samples/stock-transfer-markdown/guide.md)) to test whether your exact workspace version preserves relative PNG screenshots on import.
+
+## What Makes a Practical SOP Export
+
+1. **Source timestamps on every step** (`0:01.0`, `0:05.0`, `0:09.0`) so reviewers can jump straight back to the original clip.
+2. **Opaque pixel redaction before export** to mask client emails, internal IPs, and tokens on screenshots before sharing.
+3. **Zero vendor lock-in**: plain UTF-8 Markdown + local PNG folder + printable A4 PDF you own forever.
+4. **Browser-local frame extraction**: decode and trim existing MP4/Loom recordings locally without installing desktop software or a browser extension watching live tabs.
+
+## Generate Your Own From Any MP4 (Browser-Local)
+
+These sample PDFs and Markdown+PNG ZIP archives were generated with **[SOPSheet](https://sopsheet.com/)** — a browser-local video-to-SOP generator (free branded preview with no account; planned pack USD $19 once for 20 unbranded 1920px guide credits, no renewal, credits never expire):
+
+- [MP4 to SOP Guide Generator](https://sopsheet.com/mp4-to-sop/)
+- [Turn a Screen Recording into Markdown + PNG ZIP](https://sopsheet.com/screen-recording-to-markdown/)
+- [Turn a Support Recording into an IT / MSP Runbook](https://sopsheet.com/it-msp-sop-from-video/)
+- [No-Subscription Scribe Alternative](https://sopsheet.com/scribe-alternative/)
+- [Folge Alternative for Existing Recordings](https://sopsheet.com/folge-alternative/)
+- [Pricing & No-Renewal Pack Details](https://sopsheet.com/pricing/)
+
+## License
+
+Sample videos, Markdown guides, screenshots, and PDF templates in this repository are released under the MIT License for free reference, import testing, and adaptation.
