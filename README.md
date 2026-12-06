@@ -2,6 +2,10 @@
 
 Clean, anonymized screen-recording samples (`.mp4`), printable A4 SOP PDFs, and portable Markdown + relative PNG archives (`.zip`) for IT/MSP teams, operations leads, and customer onboarding handoffs.
 
+![SOPSheet walkthrough: upload MP4, detect steps, redact PNG pixels, and export Compact A4 PDF and Markdown ZIP](assets/sopsheet-demo.gif)
+
+> **Browser-local workflow**: Trim an existing recording, detect visual changes locally, paint numbered highlights & permanent pixel redactions onto exported PNGs, and download both a Compact/Standard A4 PDF and `guide.md` + `images/*.png`.
+
 ## What's Included
 
 | Path | Description |
