@@ -1,6 +1,24 @@
 # Video-to-SOP Samples & Markdown + PDF Runbook Templates
 
-Clean, anonymized screen-recording samples (`.mp4`), printable A4 SOP PDFs, and portable Markdown + relative PNG archives (`.zip`) for IT/MSP teams, operations leads, and customer onboarding handoffs.
+Clean, anonymized screen-recording samples (`.mp4`), printable A4 SOP PDFs, and portable Markdown or HTML with relative PNG archives (`.zip`) for IT/MSP teams, operations leads, and customer onboarding handoffs.
+
+![Two frames from a silent MP4, an A4 PDF with the queue reference permanently masked, and the matching HTML ZIP layouts for IT Glue and Confluence](assets/sopsheet-export-workflow.png)
+
+## Try the redaction sample
+
+The mock print queue uses the fictional reference `DEMO-QUEUE-4937`. It is readable in the source MP4 and replaced with opaque pixels in the two exported screenshots. The A4 PDF, Markdown ZIP and both HTML ZIPs use the same masked frames.
+
+| File | What to check |
+| :--- | :--- |
+| [Silent source MP4](samples/print-queue-redacted/recording.mp4) | Compare the source frames at 00:00 and 00:03. |
+| [A4 PDF](samples/print-queue-redacted/guide.pdf) | Both pages show the procedure and the masked reference. |
+| [Markdown + PNG ZIP](samples/print-queue-redacted/guide-markdown.zip) | Unzip and open `guide.md` alongside `images/`. |
+| [IT Glue HTML + PNG ZIP](samples/print-queue-redacted/guide-itglue-html.zip) | Unzip and open `guide.html` alongside `images/`. |
+| [Confluence HTML + PNG ZIP](samples/print-queue-redacted/guide-confluence-html.zip) | Unzip and open `Runbooks/guide.html` alongside `Runbooks/guide/`. |
+
+Both HTML layouts were checked for relative image resolution and byte-for-byte equality with the masked PNGs in the Markdown ZIP. These are sample file layouts for testing your own import workflow. Tenant imports have yet to be verified. The live free editor exports PDF and Markdown ZIP.
+
+## See the stock-transfer walkthrough
 
 ![SOPSheet walkthrough: upload MP4, detect steps, redact PNG pixels, and export Compact A4 PDF and Markdown ZIP](assets/sopsheet-demo.gif)
 
