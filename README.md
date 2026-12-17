@@ -48,7 +48,11 @@ If you maintain runbooks in **IT Glue**, **Hudu**, **Halo KB / HaloPSA**, **Conf
 
 ## Generate Your Own From Any MP4 (Browser-Local)
 
-These sample PDFs and Markdown+PNG ZIP archives were generated with **[SOPSheet](https://sopsheet.com/)** — a browser-local video-to-SOP generator (free branded preview with no account; one-time pack USD $19 once for 20 unbranded 1920px guide credits, no renewal, credits never expire):
+These sample PDFs and Markdown+PNG ZIP archives were generated with **[SOPSheet](https://sopsheet.com/)** — a browser-local video-to-SOP generator:
+
+- **Local-first privacy**: Raw MP4 and Loom recordings never leave your browser. Optional AI step-writing is **OFF by default** — keep it off for 100% local frame extraction, pixel redaction, and export.
+- **Free tier (no account)**: Export branded A4 PDF and Markdown+PNG ZIP directly in your browser.
+- **One-time credit pack (no subscription)**: USD $19 once for 20 unbranded 1920px guide credits (**$0.95 per guide**, credits never expire, zero per-seat monthly renewal).
 
 - [MP4 to SOP Guide Generator](https://sopsheet.com/mp4-to-sop/)
 - [Turn a Screen Recording into Markdown + PNG ZIP](https://sopsheet.com/screen-recording-to-markdown/)
